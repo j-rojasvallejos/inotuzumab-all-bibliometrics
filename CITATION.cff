@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: Please cite the archived version of this dataset used in your analysis.
 type: dataset
-title: Bibliometric data on inotuzumab ozogamicin and related research in acute lymphoblastic
-  leukemia, 2010–2024
+title: Bibliometric data on inotuzumab ozogamicin and related research in acute lymphoblastic leukemia,
+  2010–2024
 authors:
 - family-names: Espinoza
   given-names: Marcela
-  affiliation: Pontificia Universidad Católica de Chile
+  affiliation: PhD Program in Medical Sciences, Facultad de Medicina, Pontificia Universidad Católica,
+    Santiago, Chile
   orcid: https://orcid.org/0000-0001-9291-646X
 - family-names: Flen-Rossi
   given-names: Florencia
@@ -16,10 +17,9 @@ authors:
   given-names: Jorge
   affiliation: Universidad Andrés Bello
   orcid: https://orcid.org/0000-0002-5939-3035
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-12-15
-doi: 10.5281/zenodo.25252340
-url: https://doi.org/10.5281/zenodo.25252340
+url: https://github.com/j-rojasvallejos/inotuzumab-all-bibliometrics/releases/tag/v1.1.0
 license: CC-BY-4.0
 keywords:
 - Inotuzumab Ozogamicin
@@ -27,11 +27,11 @@ keywords:
 - Bibliometrics
 - Immunoconjugates
 - Web of Science
-abstract: This dataset accompanies the bibliometric study of inotuzumab ozogamicin in acute
-  lymphoblastic leukemia during 2010–2024. The search also included related anti-CD22 and antibody–drug
-  conjugate research. The archive contains identifiers for 311 Web of Science Core Collection
-  records, the complete search strategy, annual series, seven bibliometric tables, two aggregate
-  direct citation networks and a Python script. Publication counts and citation totals refer
-  to the 8 January 2025 export. A 14 January reference export supplies links between records
-  in the fixed corpus. The original licensed Web of Science exports are excluded.
+abstract: This dataset accompanies a bibliometric study of inotuzumab ozogamicin and related anti-CD22
+  and antibody–drug conjugate research in acute lymphoblastic leukemia, 2010–2024. It contains identifiers
+  for 311 Web of Science Core Collection records, the search strategy, annual series, seven bibliometric
+  tables and four direct citation networks. Version 1.1.0 adds the author and organization networks, node
+  tables, layout coordinates and Python code to reproduce Figures 3–6 from aggregate data. Publication
+  and citation counts use the 8 January 2025 export. The 14 January export supplied cited references only
+  for the original records. The licensed source exports are excluded.
 repository-code: https://github.com/j-rojasvallejos/inotuzumab-all-bibliometrics

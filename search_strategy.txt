@@ -5,6 +5,7 @@ Search string (Advanced Search):
 Language restriction: none (all retrieved records were in English)
 Records retrieved: 311; duplicates removed: 0; records excluded: 0; records analyzed: 311
 Indexes represented: SCI-EXPANDED (295; one also CPCI-S, one also SSCI), ESCI (11), BKCI-S (5)
-Network software: VOSviewer 1.6.19
+Direct citation networks (Figures 3–6): Python, NumPy and Matplotlib.
+Keyword co-occurrence (Figure 7): VOSviewer 1.6.19.
 
 The analytical corpus and citation counts were frozen on 8 January 2025. A separate Web of Science export dated 14 January 2025 supplied cited references for reconstructing direct citation links. Its additional record was excluded by accession-number matching before link extraction. No later citation totals were used.
