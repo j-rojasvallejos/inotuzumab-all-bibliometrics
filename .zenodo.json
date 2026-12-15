@@ -1,0 +1,31 @@
+{
+  "title": "Bibliometric data on inotuzumab ozogamicin and related research in acute lymphoblastic leukemia, 2010–2024",
+  "upload_type": "dataset",
+  "description": "This dataset accompanies the bibliometric study of inotuzumab ozogamicin in acute lymphoblastic leukemia during 2010–2024. The search also included related anti-CD22 and antibody–drug conjugate research. The archive contains identifiers for 311 Web of Science Core Collection records, the complete search strategy, annual series, seven bibliometric tables, two aggregate direct citation networks and a Python script. Publication counts and citation totals refer to the 8 January 2025 export. A 14 January reference export supplies links between records in the fixed corpus. The original licensed Web of Science exports are excluded.",
+  "creators": [
+    {
+      "name": "Espinoza, Marcela",
+      "affiliation": "Pontificia Universidad Católica de Chile",
+      "orcid": "0000-0001-9291-646X"
+    },
+    {
+      "name": "Flen-Rossi, Florencia",
+      "affiliation": "Universidad Andrés Bello",
+      "orcid": "0009-0001-3197-9894"
+    },
+    {
+      "name": "Rojas-Vallejos, Jorge",
+      "affiliation": "Universidad Andrés Bello",
+      "orcid": "0000-0002-5939-3035"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Inotuzumab Ozogamicin",
+    "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+    "Bibliometrics",
+    "Immunoconjugates",
+    "Web of Science"
+  ]
+}
