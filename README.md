@@ -2,7 +2,13 @@
 
 **Marcela Espinoza, Florencia Flen-Rossi and Jorge Rojas-Vallejos**
 
-**Version 1.1.0** · [GitHub release](https://github.com/j-rojasvallejos/inotuzumab-all-bibliometrics/releases/tag/v1.1.0) · [Zenodo version history](https://doi.org/10.5281/zenodo.25252339)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25254556.svg)](https://doi.org/10.5281/zenodo.25254556)
+
+**Cite the archived dataset**
+
+Espinoza, M., Flen-Rossi, F., & Rojas-Vallejos, J. (2026). *Bibliometric data on inotuzumab ozogamicin and related research in acute lymphoblastic leukemia, 2010–2024* (v1.1.0) [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.25254556](https://doi.org/10.5281/zenodo.25254556)
+
+[Download v1.1.0](https://zenodo.org/records/25254556) · [GitHub release](https://github.com/j-rojasvallejos/inotuzumab-all-bibliometrics/releases/tag/v1.1.0) · [Zenodo version history](https://doi.org/10.5281/zenodo.25252339)
 
 This dataset accompanies *Bibliometric analysis of global research on inotuzumab ozogamicin in acute lymphoblastic leukemia, 2010-2024*. The search covered inotuzumab ozogamicin and related anti-CD22 and antibody–drug conjugate research. The 311 records describe the full search yield, including studies outside the specific drug–disease pair. The archive contains no patient data.
 
