@@ -1,0 +1,10 @@
+Database: Web of Science Core Collection (Clarivate)
+Date of search and export: 8 January 2025
+Search string (Advanced Search):
+(TI=("Inotuzumab" OR "Besponsa" OR "CMC-544" OR "anti-CD22" OR "antibody-drug conjugate")) AND (TS=("acute lymphoblastic leukemia" OR "ALL" OR "leukemia" OR "CD22")) AND PY=(2010-2024) AND DT=(Article) AND WC=("Oncology" OR "Hematology" OR "Pharmacology & Pharmacy")
+Language restriction: none (all retrieved records were in English)
+Records retrieved: 311; duplicates removed: 0; records excluded: 0; records analyzed: 311
+Indexes represented: SCI-EXPANDED (295; one also CPCI-S, one also SSCI), ESCI (11), BKCI-S (5)
+Network software: VOSviewer 1.6.19
+
+The analytical corpus and citation counts were frozen on 8 January 2025. A separate Web of Science export dated 14 January 2025 supplied cited references for reconstructing direct citation links. Its additional record was excluded by accession-number matching before link extraction. No later citation totals were used.
