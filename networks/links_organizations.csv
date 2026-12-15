@@ -1,0 +1,864 @@
+entity_1,entity_2,weight
+ADC Therapeut UK Ltd,Cleveland Clin,2
+ADC Therapeut UK Ltd,Columbia Univ,1
+ADC Therapeut UK Ltd,Dana Farber Canc Inst,1
+ADC Therapeut UK Ltd,Duke Univ,7
+ADC Therapeut UK Ltd,Emory Univ,2
+ADC Therapeut UK Ltd,Fred Hutchinson Canc Res Ctr,5
+ADC Therapeut UK Ltd,Genentech Inc,3
+ADC Therapeut UK Ltd,Goethe Univ,1
+ADC Therapeut UK Ltd,Hackensack Univ,2
+ADC Therapeut UK Ltd,ImmunoGen Inc,3
+ADC Therapeut UK Ltd,Johns Hopkins Univ,1
+ADC Therapeut UK Ltd,Massachusetts Gen Hosp,1
+ADC Therapeut UK Ltd,Med Coll Wisconsin,5
+ADC Therapeut UK Ltd,Mem Sloan Kettering Canc Ctr,7
+ADC Therapeut UK Ltd,NCI,2
+ADC Therapeut UK Ltd,Ohio State Univ,1
+ADC Therapeut UK Ltd,Pfizer Inc,1
+ADC Therapeut UK Ltd,Sarah Cannon Res Inst,3
+ADC Therapeut UK Ltd,Seattle Genet Inc,2
+ADC Therapeut UK Ltd,St Jude Childrens Res Hosp,1
+ADC Therapeut UK Ltd,Stanford Canc Inst,1
+ADC Therapeut UK Ltd,Stanford Univ,1
+ADC Therapeut UK Ltd,Univ Alabama Birmingham,3
+ADC Therapeut UK Ltd,Univ Chicago,5
+ADC Therapeut UK Ltd,Univ Hosp Munster,1
+ADC Therapeut UK Ltd,Univ Manchester,1
+ADC Therapeut UK Ltd,Univ Penn,1
+ADC Therapeut UK Ltd,Univ Texas MD Anderson Canc Ctr,5
+ADC Therapeut UK Ltd,Univ Washington,4
+ADC Therapeut UK Ltd,Univ Wisconsin,1
+ADC Therapeut UK Ltd,Washington Univ,4
+ADC Therapeut UK Ltd,Weill Cornell Med Coll,3
+Amgen Inc,City Hope Natl Med Ctr,1
+Amgen Inc,Cleveland Clin,2
+Amgen Inc,Daiichi Sankyo Co Ltd,2
+Amgen Inc,Dana Farber Canc Inst,3
+Amgen Inc,Fred Hutchinson Canc Res Ctr,1
+Amgen Inc,Genentech Inc,1
+Amgen Inc,Goethe Univ,1
+Amgen Inc,Harvard Med Sch,1
+Amgen Inc,Karmanos Canc Inst,1
+Amgen Inc,Mayo Clin,1
+Amgen Inc,Med Coll Wisconsin,1
+Amgen Inc,Natl Canc Ctr,1
+Amgen Inc,Pfizer Inc,2
+Amgen Inc,Seattle Genet Inc,1
+Amgen Inc,Stanford Canc Inst,1
+Amgen Inc,Stanford Univ,1
+Amgen Inc,Univ Bologna,1
+Amgen Inc,Univ Calif Irvine,1
+Amgen Inc,Univ Chicago,2
+Amgen Inc,Univ Hosp Munster,1
+Amgen Inc,Univ Klinikum Munster,1
+Amgen Inc,Univ Texas MD Anderson Canc Ctr,1
+Amgen Inc,Univ Washington,2
+Amgen Inc,Univ Wisconsin,1
+CHRU Lille,Childrens Hosp Philadelphia,3
+CHRU Lille,Cleveland Clin,2
+CHRU Lille,Dana Farber Canc Inst,3
+CHRU Lille,Florida Canc Specialists,1
+CHRU Lille,Genentech Inc,3
+CHRU Lille,Goethe Univ,2
+CHRU Lille,Johns Hopkins Univ,3
+CHRU Lille,Mayo Clin,2
+CHRU Lille,Mem Sloan Kettering Canc Ctr,1
+CHRU Lille,NCI,6
+CHRU Lille,Ohio State Univ,1
+CHRU Lille,Pfizer Inc,9
+CHRU Lille,Princess Maxima Ctr Pediat Oncol,7
+CHRU Lille,Sarah Cannon Res Inst,1
+CHRU Lille,St Jude Childrens Res Hosp,4
+CHRU Lille,Stanford Canc Inst,2
+CHRU Lille,Stanford Univ,1
+CHRU Lille,Univ Calif Irvine,1
+CHRU Lille,Univ Calif San Francisco,5
+CHRU Lille,Univ Cattolica Sacro Cuore,2
+CHRU Lille,Univ Chicago,2
+CHRU Lille,Univ Cincinnati,5
+CHRU Lille,Univ Colorado,4
+CHRU Lille,Univ Hosp Munster,2
+CHRU Lille,Univ Manchester,1
+CHRU Lille,Univ Penn,3
+CHRU Lille,Univ Southern Calif,5
+CHRU Lille,Univ Texas MD Anderson Canc Ctr,7
+CHRU Lille,Univ Washington,1
+Childrens Hosp Philadelphia,Cleveland Clin,6
+Childrens Hosp Philadelphia,Dana Farber Canc Inst,6
+Childrens Hosp Philadelphia,Duke Univ,1
+Childrens Hosp Philadelphia,Goethe Univ,5
+Childrens Hosp Philadelphia,Johns Hopkins Univ,1
+Childrens Hosp Philadelphia,Mayo Clin,4
+Childrens Hosp Philadelphia,Mem Sloan Kettering Canc Ctr,1
+Childrens Hosp Philadelphia,NCI,8
+Childrens Hosp Philadelphia,Natl Canc Ctr,1
+Childrens Hosp Philadelphia,Pfizer Inc,10
+Childrens Hosp Philadelphia,Princess Maxima Ctr Pediat Oncol,6
+Childrens Hosp Philadelphia,Sarah Cannon Res Inst,1
+Childrens Hosp Philadelphia,Seattle Genet Inc,1
+Childrens Hosp Philadelphia,St Jude Childrens Res Hosp,3
+Childrens Hosp Philadelphia,Stanford Canc Inst,4
+Childrens Hosp Philadelphia,Stanford Univ,1
+Childrens Hosp Philadelphia,Univ Alabama Birmingham,1
+Childrens Hosp Philadelphia,Univ Bologna,1
+Childrens Hosp Philadelphia,Univ Calif Irvine,4
+Childrens Hosp Philadelphia,Univ Calif San Francisco,5
+Childrens Hosp Philadelphia,Univ Cattolica Sacro Cuore,3
+Childrens Hosp Philadelphia,Univ Chicago,5
+Childrens Hosp Philadelphia,Univ Cincinnati,7
+Childrens Hosp Philadelphia,Univ Colorado,1
+Childrens Hosp Philadelphia,Univ Hosp Munster,2
+Childrens Hosp Philadelphia,Univ Klinikum Munster,1
+Childrens Hosp Philadelphia,Univ Penn,4
+Childrens Hosp Philadelphia,Univ Southern Calif,7
+Childrens Hosp Philadelphia,Univ Texas MD Anderson Canc Ctr,10
+Childrens Hosp Philadelphia,Univ Washington,2
+Childrens Hosp Philadelphia,Washington Univ,1
+Childrens Hosp Philadelphia,Weill Cornell Med Coll,1
+City Hope Natl Med Ctr,Cleveland Clin,13
+City Hope Natl Med Ctr,Columbia Univ,1
+City Hope Natl Med Ctr,Dana Farber Canc Inst,11
+City Hope Natl Med Ctr,Fox Chase Canc Ctr,1
+City Hope Natl Med Ctr,Fred Hutchinson Canc Res Ctr,1
+City Hope Natl Med Ctr,Goethe Univ,3
+City Hope Natl Med Ctr,Hackensack Univ,1
+City Hope Natl Med Ctr,ImmunoGen Inc,1
+City Hope Natl Med Ctr,Johns Hopkins Univ,1
+City Hope Natl Med Ctr,Karmanos Canc Inst,3
+City Hope Natl Med Ctr,Mayo Clin,3
+City Hope Natl Med Ctr,Med Coll Wisconsin,2
+City Hope Natl Med Ctr,Mem Sloan Kettering Canc Ctr,1
+City Hope Natl Med Ctr,NCI,2
+City Hope Natl Med Ctr,Pfizer Inc,11
+City Hope Natl Med Ctr,Seattle Genet Inc,2
+City Hope Natl Med Ctr,St Jude Childrens Res Hosp,1
+City Hope Natl Med Ctr,Stanford Canc Inst,4
+City Hope Natl Med Ctr,Stanford Univ,2
+City Hope Natl Med Ctr,Univ Alabama Birmingham,2
+City Hope Natl Med Ctr,Univ Bologna,1
+City Hope Natl Med Ctr,Univ Calif Irvine,9
+City Hope Natl Med Ctr,Univ Calif San Francisco,1
+City Hope Natl Med Ctr,Univ Cattolica Sacro Cuore,1
+City Hope Natl Med Ctr,Univ Chicago,8
+City Hope Natl Med Ctr,Univ Cincinnati,1
+City Hope Natl Med Ctr,Univ Hosp Munster,1
+City Hope Natl Med Ctr,Univ Klinikum Munster,4
+City Hope Natl Med Ctr,Univ Penn,3
+City Hope Natl Med Ctr,Univ Southern Calif,2
+City Hope Natl Med Ctr,Univ Texas MD Anderson Canc Ctr,16
+City Hope Natl Med Ctr,Univ Washington,6
+City Hope Natl Med Ctr,Univ Wisconsin,2
+City Hope Natl Med Ctr,Washington Univ,1
+Cleveland Clin,Dana Farber Canc Inst,68
+Cleveland Clin,Duke Univ,2
+Cleveland Clin,Emory Univ,2
+Cleveland Clin,Fox Chase Canc Ctr,8
+Cleveland Clin,Fred Hutchinson Canc Res Ctr,9
+Cleveland Clin,Genentech Inc,4
+Cleveland Clin,Goethe Univ,24
+Cleveland Clin,Hackensack Univ,4
+Cleveland Clin,ImmunoGen Inc,2
+Cleveland Clin,Immunomedics,1
+Cleveland Clin,Johns Hopkins Univ,13
+Cleveland Clin,Karmanos Canc Inst,13
+Cleveland Clin,Massachusetts Gen Hosp,6
+Cleveland Clin,Mayo Clin,8
+Cleveland Clin,Med Coll Wisconsin,6
+Cleveland Clin,Mem Sloan Kettering Canc Ctr,13
+Cleveland Clin,NCI,11
+Cleveland Clin,Natl Canc Ctr,6
+Cleveland Clin,Ohio State Univ,6
+Cleveland Clin,Pfizer Inc,73
+Cleveland Clin,Princess Maxima Ctr Pediat Oncol,3
+Cleveland Clin,Sarah Cannon Res Inst,2
+Cleveland Clin,Seattle Genet Inc,2
+Cleveland Clin,St Jude Childrens Res Hosp,10
+Cleveland Clin,Stanford Canc Inst,37
+Cleveland Clin,Stanford Univ,7
+Cleveland Clin,Univ Alabama Birmingham,11
+Cleveland Clin,Univ Bologna,13
+Cleveland Clin,Univ Calif Irvine,50
+Cleveland Clin,Univ Calif San Francisco,8
+Cleveland Clin,Univ Cattolica Sacro Cuore,5
+Cleveland Clin,Univ Chicago,53
+Cleveland Clin,Univ Cincinnati,7
+Cleveland Clin,Univ Colorado,4
+Cleveland Clin,Univ Hosp Munster,10
+Cleveland Clin,Univ Klinikum Munster,26
+Cleveland Clin,Univ Manchester,4
+Cleveland Clin,Univ Penn,13
+Cleveland Clin,Univ Southern Calif,15
+Cleveland Clin,Univ Texas MD Anderson Canc Ctr,113
+Cleveland Clin,Univ Washington,41
+Cleveland Clin,Univ Wisconsin,7
+Cleveland Clin,Washington Univ,5
+Cleveland Clin,Weill Cornell Med Coll,4
+Columbia Univ,Dana Farber Canc Inst,1
+Columbia Univ,Duke Univ,1
+Columbia Univ,Hackensack Univ,2
+Columbia Univ,ImmunoGen Inc,1
+Columbia Univ,Karmanos Canc Inst,2
+Columbia Univ,Massachusetts Gen Hosp,1
+Columbia Univ,Mem Sloan Kettering Canc Ctr,1
+Columbia Univ,Sarah Cannon Res Inst,1
+Columbia Univ,Seattle Genet Inc,4
+Columbia Univ,Univ Alabama Birmingham,1
+Columbia Univ,Univ Cattolica Sacro Cuore,1
+Columbia Univ,Univ Texas MD Anderson Canc Ctr,1
+Columbia Univ,Univ Washington,2
+Columbia Univ,Washington Univ,1
+Columbia Univ,Yale Univ,2
+Daiichi Sankyo Co Ltd,Dana Farber Canc Inst,1
+Daiichi Sankyo Co Ltd,Harvard Med Sch,1
+Daiichi Sankyo Co Ltd,ImmunoGen Inc,2
+Daiichi Sankyo Co Ltd,NCI,1
+Daiichi Sankyo Co Ltd,Natl Canc Ctr,4
+Daiichi Sankyo Co Ltd,Pfizer Inc,1
+Daiichi Sankyo Co Ltd,Univ Texas MD Anderson Canc Ctr,2
+Dana Farber Canc Inst,Duke Univ,1
+Dana Farber Canc Inst,Florida Canc Specialists,2
+Dana Farber Canc Inst,Fox Chase Canc Ctr,12
+Dana Farber Canc Inst,Fred Hutchinson Canc Res Ctr,7
+Dana Farber Canc Inst,Goethe Univ,20
+Dana Farber Canc Inst,Hackensack Univ,1
+Dana Farber Canc Inst,ImmunoGen Inc,8
+Dana Farber Canc Inst,Johns Hopkins Univ,12
+Dana Farber Canc Inst,Karmanos Canc Inst,12
+Dana Farber Canc Inst,Massachusetts Gen Hosp,11
+Dana Farber Canc Inst,Mayo Clin,6
+Dana Farber Canc Inst,Med Coll Wisconsin,5
+Dana Farber Canc Inst,Mem Sloan Kettering Canc Ctr,12
+Dana Farber Canc Inst,NCI,11
+Dana Farber Canc Inst,Natl Canc Ctr,4
+Dana Farber Canc Inst,Ohio State Univ,11
+Dana Farber Canc Inst,Pfizer Inc,68
+Dana Farber Canc Inst,Princess Maxima Ctr Pediat Oncol,3
+Dana Farber Canc Inst,Sarah Cannon Res Inst,9
+Dana Farber Canc Inst,Seattle Genet Inc,2
+Dana Farber Canc Inst,St Jude Childrens Res Hosp,9
+Dana Farber Canc Inst,Stanford Canc Inst,33
+Dana Farber Canc Inst,Stanford Univ,4
+Dana Farber Canc Inst,Univ Alabama Birmingham,10
+Dana Farber Canc Inst,Univ Bologna,12
+Dana Farber Canc Inst,Univ Calif Irvine,41
+Dana Farber Canc Inst,Univ Calif San Francisco,7
+Dana Farber Canc Inst,Univ Cattolica Sacro Cuore,5
+Dana Farber Canc Inst,Univ Chicago,49
+Dana Farber Canc Inst,Univ Cincinnati,6
+Dana Farber Canc Inst,Univ Colorado,4
+Dana Farber Canc Inst,Univ Hosp Munster,10
+Dana Farber Canc Inst,Univ Klinikum Munster,25
+Dana Farber Canc Inst,Univ Oklahoma,5
+Dana Farber Canc Inst,Univ Penn,12
+Dana Farber Canc Inst,Univ Southern Calif,16
+Dana Farber Canc Inst,Univ Texas MD Anderson Canc Ctr,87
+Dana Farber Canc Inst,Univ Washington,37
+Dana Farber Canc Inst,Univ Wisconsin,4
+Dana Farber Canc Inst,Washington Univ,2
+Dana Farber Canc Inst,Weill Cornell Med Coll,5
+Duke Univ,Emory Univ,1
+Duke Univ,Florida Canc Specialists,2
+Duke Univ,Fred Hutchinson Canc Res Ctr,1
+Duke Univ,Goethe Univ,1
+Duke Univ,Johns Hopkins Univ,1
+Duke Univ,Med Coll Wisconsin,1
+Duke Univ,Pfizer Inc,1
+Duke Univ,Sarah Cannon Res Inst,1
+Duke Univ,Seattle Genet Inc,1
+Duke Univ,Stanford Canc Inst,1
+Duke Univ,Univ Alabama Birmingham,1
+Duke Univ,Univ Calif San Francisco,1
+Duke Univ,Univ Chicago,1
+Duke Univ,Univ Hosp Munster,1
+Duke Univ,Univ Manchester,1
+Duke Univ,Univ Penn,1
+Duke Univ,Univ Texas MD Anderson Canc Ctr,2
+Duke Univ,Univ Washington,3
+Duke Univ,Washington Univ,1
+Duke Univ,Weill Cornell Med Coll,4
+Emory Univ,Fox Chase Canc Ctr,1
+Emory Univ,Genentech Inc,2
+Emory Univ,Hackensack Univ,2
+Emory Univ,Massachusetts Gen Hosp,1
+Emory Univ,Mem Sloan Kettering Canc Ctr,2
+Emory Univ,NCI,4
+Emory Univ,Natl Canc Ctr,1
+Emory Univ,Pfizer Inc,2
+Emory Univ,Sarah Cannon Res Inst,1
+Emory Univ,St Jude Childrens Res Hosp,2
+Emory Univ,Stanford Univ,1
+Emory Univ,Univ Alabama Birmingham,3
+Emory Univ,Univ Cattolica Sacro Cuore,1
+Emory Univ,Univ Manchester,1
+Emory Univ,Univ Penn,2
+Emory Univ,Univ Southern Calif,1
+Emory Univ,Univ Texas MD Anderson Canc Ctr,4
+Emory Univ,Univ Wisconsin,1
+Emory Univ,Washington Univ,3
+Emory Univ,Yale Univ,2
+Florida Canc Specialists,Fred Hutchinson Canc Res Ctr,1
+Florida Canc Specialists,Genentech Inc,2
+Florida Canc Specialists,Harvard Med Sch,1
+Florida Canc Specialists,Mayo Clin,2
+Florida Canc Specialists,NCI,2
+Florida Canc Specialists,Sarah Cannon Res Inst,2
+Florida Canc Specialists,Seattle Genet Inc,3
+Florida Canc Specialists,Stanford Univ,1
+Florida Canc Specialists,Univ Alabama Birmingham,2
+Florida Canc Specialists,Univ Calif Davis,2
+Florida Canc Specialists,Univ Calif San Francisco,2
+Florida Canc Specialists,Univ Chicago,2
+Florida Canc Specialists,Univ Hosp Munster,1
+Florida Canc Specialists,Univ Oklahoma,1
+Florida Canc Specialists,Univ Southern Calif,2
+Florida Canc Specialists,Univ Texas MD Anderson Canc Ctr,2
+Florida Canc Specialists,Weill Cornell Med Coll,4
+Fox Chase Canc Ctr,Genentech Inc,4
+Fox Chase Canc Ctr,Hackensack Univ,4
+Fox Chase Canc Ctr,ImmunoGen Inc,7
+Fox Chase Canc Ctr,Karmanos Canc Inst,1
+Fox Chase Canc Ctr,Massachusetts Gen Hosp,10
+Fox Chase Canc Ctr,Mem Sloan Kettering Canc Ctr,6
+Fox Chase Canc Ctr,Natl Canc Ctr,4
+Fox Chase Canc Ctr,Ohio State Univ,10
+Fox Chase Canc Ctr,Pfizer Inc,9
+Fox Chase Canc Ctr,Sarah Cannon Res Inst,9
+Fox Chase Canc Ctr,Stanford Canc Inst,1
+Fox Chase Canc Ctr,Stanford Univ,2
+Fox Chase Canc Ctr,Univ Alabama Birmingham,7
+Fox Chase Canc Ctr,Univ Calif Irvine,1
+Fox Chase Canc Ctr,Univ Chicago,2
+Fox Chase Canc Ctr,Univ Klinikum Munster,1
+Fox Chase Canc Ctr,Univ Manchester,3
+Fox Chase Canc Ctr,Univ Oklahoma,6
+Fox Chase Canc Ctr,Univ Penn,3
+Fox Chase Canc Ctr,Univ Southern Calif,1
+Fox Chase Canc Ctr,Univ Texas MD Anderson Canc Ctr,10
+Fox Chase Canc Ctr,Univ Washington,3
+Fox Chase Canc Ctr,Univ Wisconsin,2
+Fox Chase Canc Ctr,Washington Univ,4
+Fred Hutchinson Canc Res Ctr,Genentech Inc,4
+Fred Hutchinson Canc Res Ctr,Goethe Univ,2
+Fred Hutchinson Canc Res Ctr,ImmunoGen Inc,2
+Fred Hutchinson Canc Res Ctr,Johns Hopkins Univ,2
+Fred Hutchinson Canc Res Ctr,Karmanos Canc Inst,1
+Fred Hutchinson Canc Res Ctr,Massachusetts Gen Hosp,1
+Fred Hutchinson Canc Res Ctr,Mem Sloan Kettering Canc Ctr,3
+Fred Hutchinson Canc Res Ctr,NCI,1
+Fred Hutchinson Canc Res Ctr,Ohio State Univ,2
+Fred Hutchinson Canc Res Ctr,Pfizer Inc,6
+Fred Hutchinson Canc Res Ctr,Sarah Cannon Res Inst,2
+Fred Hutchinson Canc Res Ctr,Seattle Genet Inc,2
+Fred Hutchinson Canc Res Ctr,Stanford Canc Inst,4
+Fred Hutchinson Canc Res Ctr,Univ Alabama Birmingham,1
+Fred Hutchinson Canc Res Ctr,Univ Bologna,2
+Fred Hutchinson Canc Res Ctr,Univ Calif Irvine,1
+Fred Hutchinson Canc Res Ctr,Univ Cattolica Sacro Cuore,1
+Fred Hutchinson Canc Res Ctr,Univ Chicago,5
+Fred Hutchinson Canc Res Ctr,Univ Hosp Munster,2
+Fred Hutchinson Canc Res Ctr,Univ Klinikum Munster,1
+Fred Hutchinson Canc Res Ctr,Univ Manchester,1
+Fred Hutchinson Canc Res Ctr,Univ Penn,1
+Fred Hutchinson Canc Res Ctr,Univ Southern Calif,1
+Fred Hutchinson Canc Res Ctr,Univ Texas MD Anderson Canc Ctr,9
+Fred Hutchinson Canc Res Ctr,Univ Washington,6
+Fred Hutchinson Canc Res Ctr,Washington Univ,1
+Fred Hutchinson Canc Res Ctr,Weill Cornell Med Coll,1
+Genentech Inc,Hackensack Univ,3
+Genentech Inc,Harvard Med Sch,4
+Genentech Inc,ImmunoGen Inc,1
+Genentech Inc,Massachusetts Gen Hosp,3
+Genentech Inc,NCI,1
+Genentech Inc,Ohio State Univ,1
+Genentech Inc,Sarah Cannon Res Inst,6
+Genentech Inc,Seattle Genet Inc,6
+Genentech Inc,Stanford Univ,6
+Genentech Inc,Univ Alabama Birmingham,7
+Genentech Inc,Univ Calif Davis,1
+Genentech Inc,Univ Calif San Francisco,4
+Genentech Inc,Univ Hosp Munster,3
+Genentech Inc,Univ Manchester,1
+Genentech Inc,Univ Oklahoma,4
+Genentech Inc,Univ Penn,2
+Genentech Inc,Univ Texas MD Anderson Canc Ctr,4
+Genentech Inc,Univ Washington,1
+Genentech Inc,Univ Wisconsin,3
+Genentech Inc,Weill Cornell Med Coll,1
+Genentech Inc,Yale Univ,2
+Goethe Univ,Johns Hopkins Univ,4
+Goethe Univ,Karmanos Canc Inst,3
+Goethe Univ,Mayo Clin,1
+Goethe Univ,Med Coll Wisconsin,1
+Goethe Univ,Mem Sloan Kettering Canc Ctr,4
+Goethe Univ,NCI,7
+Goethe Univ,Natl Canc Ctr,1
+Goethe Univ,Ohio State Univ,1
+Goethe Univ,Pfizer Inc,26
+Goethe Univ,Princess Maxima Ctr Pediat Oncol,4
+Goethe Univ,St Jude Childrens Res Hosp,6
+Goethe Univ,Stanford Canc Inst,13
+Goethe Univ,Univ Bologna,3
+Goethe Univ,Univ Calif Irvine,15
+Goethe Univ,Univ Calif San Francisco,4
+Goethe Univ,Univ Cattolica Sacro Cuore,2
+Goethe Univ,Univ Chicago,17
+Goethe Univ,Univ Cincinnati,4
+Goethe Univ,Univ Colorado,3
+Goethe Univ,Univ Hosp Munster,4
+Goethe Univ,Univ Klinikum Munster,10
+Goethe Univ,Univ Penn,2
+Goethe Univ,Univ Southern Calif,9
+Goethe Univ,Univ Texas MD Anderson Canc Ctr,34
+Goethe Univ,Univ Washington,14
+Goethe Univ,Weill Cornell Med Coll,1
+Hackensack Univ,ImmunoGen Inc,1
+Hackensack Univ,Karmanos Canc Inst,2
+Hackensack Univ,Massachusetts Gen Hosp,1
+Hackensack Univ,Ohio State Univ,1
+Hackensack Univ,Sarah Cannon Res Inst,1
+Hackensack Univ,Seattle Genet Inc,4
+Hackensack Univ,Univ Alabama Birmingham,4
+Hackensack Univ,Univ Manchester,1
+Hackensack Univ,Univ Penn,2
+Hackensack Univ,Univ Texas MD Anderson Canc Ctr,4
+Hackensack Univ,Univ Washington,2
+Hackensack Univ,Yale Univ,1
+Harvard Med Sch,ImmunoGen Inc,1
+Harvard Med Sch,Natl Canc Ctr,1
+Harvard Med Sch,Sarah Cannon Res Inst,3
+Harvard Med Sch,Univ Alabama Birmingham,2
+Harvard Med Sch,Univ Calif San Francisco,1
+Harvard Med Sch,Univ Cattolica Sacro Cuore,1
+Harvard Med Sch,Univ Oklahoma,2
+Harvard Med Sch,Weill Cornell Med Coll,1
+Harvard Med Sch,Yale Univ,3
+ImmunoGen Inc,Karmanos Canc Inst,1
+ImmunoGen Inc,Massachusetts Gen Hosp,5
+ImmunoGen Inc,Mem Sloan Kettering Canc Ctr,5
+ImmunoGen Inc,Natl Canc Ctr,1
+ImmunoGen Inc,Ohio State Univ,9
+ImmunoGen Inc,Pfizer Inc,1
+ImmunoGen Inc,Sarah Cannon Res Inst,7
+ImmunoGen Inc,Seattle Genet Inc,3
+ImmunoGen Inc,Univ Alabama Birmingham,3
+ImmunoGen Inc,Univ Oklahoma,4
+ImmunoGen Inc,Univ Penn,3
+ImmunoGen Inc,Univ Texas MD Anderson Canc Ctr,4
+ImmunoGen Inc,Univ Washington,3
+Immunomedics,Mayo Clin,2
+Immunomedics,NCI,1
+Johns Hopkins Univ,Karmanos Canc Inst,1
+Johns Hopkins Univ,Mayo Clin,2
+Johns Hopkins Univ,Med Coll Wisconsin,1
+Johns Hopkins Univ,Mem Sloan Kettering Canc Ctr,1
+Johns Hopkins Univ,NCI,1
+Johns Hopkins Univ,Pfizer Inc,14
+Johns Hopkins Univ,Princess Maxima Ctr Pediat Oncol,5
+Johns Hopkins Univ,St Jude Childrens Res Hosp,1
+Johns Hopkins Univ,Stanford Canc Inst,4
+Johns Hopkins Univ,Stanford Univ,1
+Johns Hopkins Univ,Univ Bologna,2
+Johns Hopkins Univ,Univ Calif Irvine,5
+Johns Hopkins Univ,Univ Calif San Francisco,1
+Johns Hopkins Univ,Univ Cattolica Sacro Cuore,3
+Johns Hopkins Univ,Univ Chicago,9
+Johns Hopkins Univ,Univ Cincinnati,3
+Johns Hopkins Univ,Univ Hosp Munster,3
+Johns Hopkins Univ,Univ Klinikum Munster,3
+Johns Hopkins Univ,Univ Penn,1
+Johns Hopkins Univ,Univ Southern Calif,4
+Johns Hopkins Univ,Univ Texas MD Anderson Canc Ctr,11
+Johns Hopkins Univ,Univ Washington,8
+Johns Hopkins Univ,Univ Wisconsin,1
+Johns Hopkins Univ,Weill Cornell Med Coll,2
+Karmanos Canc Inst,Massachusetts Gen Hosp,1
+Karmanos Canc Inst,Mayo Clin,3
+Karmanos Canc Inst,Med Coll Wisconsin,2
+Karmanos Canc Inst,Mem Sloan Kettering Canc Ctr,1
+Karmanos Canc Inst,NCI,2
+Karmanos Canc Inst,Pfizer Inc,10
+Karmanos Canc Inst,Seattle Genet Inc,4
+Karmanos Canc Inst,St Jude Childrens Res Hosp,1
+Karmanos Canc Inst,Stanford Canc Inst,4
+Karmanos Canc Inst,Stanford Univ,2
+Karmanos Canc Inst,Univ Alabama Birmingham,1
+Karmanos Canc Inst,Univ Bologna,1
+Karmanos Canc Inst,Univ Calif Irvine,9
+Karmanos Canc Inst,Univ Calif San Francisco,1
+Karmanos Canc Inst,Univ Cattolica Sacro Cuore,1
+Karmanos Canc Inst,Univ Chicago,8
+Karmanos Canc Inst,Univ Cincinnati,1
+Karmanos Canc Inst,Univ Hosp Munster,1
+Karmanos Canc Inst,Univ Klinikum Munster,4
+Karmanos Canc Inst,Univ Penn,3
+Karmanos Canc Inst,Univ Southern Calif,2
+Karmanos Canc Inst,Univ Texas MD Anderson Canc Ctr,16
+Karmanos Canc Inst,Univ Washington,7
+Karmanos Canc Inst,Univ Wisconsin,2
+Massachusetts Gen Hosp,Mem Sloan Kettering Canc Ctr,3
+Massachusetts Gen Hosp,Ohio State Univ,8
+Massachusetts Gen Hosp,Pfizer Inc,4
+Massachusetts Gen Hosp,Sarah Cannon Res Inst,9
+Massachusetts Gen Hosp,Seattle Genet Inc,2
+Massachusetts Gen Hosp,Stanford Canc Inst,1
+Massachusetts Gen Hosp,Univ Alabama Birmingham,5
+Massachusetts Gen Hosp,Univ Bologna,1
+Massachusetts Gen Hosp,Univ Calif Irvine,2
+Massachusetts Gen Hosp,Univ Chicago,3
+Massachusetts Gen Hosp,Univ Hosp Munster,1
+Massachusetts Gen Hosp,Univ Klinikum Munster,2
+Massachusetts Gen Hosp,Univ Oklahoma,6
+Massachusetts Gen Hosp,Univ Penn,3
+Massachusetts Gen Hosp,Univ Southern Calif,1
+Massachusetts Gen Hosp,Univ Texas MD Anderson Canc Ctr,4
+Massachusetts Gen Hosp,Univ Washington,4
+Massachusetts Gen Hosp,Yale Univ,1
+Mayo Clin,Med Coll Wisconsin,2
+Mayo Clin,Mem Sloan Kettering Canc Ctr,2
+Mayo Clin,NCI,2
+Mayo Clin,Natl Canc Ctr,1
+Mayo Clin,Pfizer Inc,8
+Mayo Clin,Princess Maxima Ctr Pediat Oncol,5
+Mayo Clin,Sarah Cannon Res Inst,1
+Mayo Clin,Seattle Genet Inc,1
+Mayo Clin,St Jude Childrens Res Hosp,1
+Mayo Clin,Stanford Canc Inst,1
+Mayo Clin,Stanford Univ,2
+Mayo Clin,Univ Alabama Birmingham,1
+Mayo Clin,Univ Bologna,1
+Mayo Clin,Univ Calif Irvine,6
+Mayo Clin,Univ Calif San Francisco,3
+Mayo Clin,Univ Cattolica Sacro Cuore,3
+Mayo Clin,Univ Chicago,3
+Mayo Clin,Univ Cincinnati,4
+Mayo Clin,Univ Colorado,1
+Mayo Clin,Univ Penn,1
+Mayo Clin,Univ Southern Calif,4
+Mayo Clin,Univ Texas MD Anderson Canc Ctr,13
+Mayo Clin,Univ Washington,3
+Mayo Clin,Univ Wisconsin,2
+Mayo Clin,Weill Cornell Med Coll,2
+Med Coll Wisconsin,Mem Sloan Kettering Canc Ctr,2
+Med Coll Wisconsin,Pfizer Inc,4
+Med Coll Wisconsin,Sarah Cannon Res Inst,1
+Med Coll Wisconsin,Stanford Canc Inst,1
+Med Coll Wisconsin,Stanford Univ,2
+Med Coll Wisconsin,Univ Alabama Birmingham,1
+Med Coll Wisconsin,Univ Bologna,1
+Med Coll Wisconsin,Univ Calif Irvine,4
+Med Coll Wisconsin,Univ Cattolica Sacro Cuore,1
+Med Coll Wisconsin,Univ Chicago,3
+Med Coll Wisconsin,Univ Hosp Munster,1
+Med Coll Wisconsin,Univ Southern Calif,1
+Med Coll Wisconsin,Univ Texas MD Anderson Canc Ctr,10
+Med Coll Wisconsin,Univ Washington,1
+Med Coll Wisconsin,Univ Wisconsin,2
+Med Coll Wisconsin,Washington Univ,1
+Mem Sloan Kettering Canc Ctr,NCI,4
+Mem Sloan Kettering Canc Ctr,Ohio State Univ,5
+Mem Sloan Kettering Canc Ctr,Pfizer Inc,9
+Mem Sloan Kettering Canc Ctr,Sarah Cannon Res Inst,4
+Mem Sloan Kettering Canc Ctr,Seattle Genet Inc,1
+Mem Sloan Kettering Canc Ctr,St Jude Childrens Res Hosp,1
+Mem Sloan Kettering Canc Ctr,Stanford Canc Inst,5
+Mem Sloan Kettering Canc Ctr,Stanford Univ,2
+Mem Sloan Kettering Canc Ctr,Univ Alabama Birmingham,5
+Mem Sloan Kettering Canc Ctr,Univ Calif Irvine,3
+Mem Sloan Kettering Canc Ctr,Univ Calif San Francisco,1
+Mem Sloan Kettering Canc Ctr,Univ Cattolica Sacro Cuore,1
+Mem Sloan Kettering Canc Ctr,Univ Chicago,9
+Mem Sloan Kettering Canc Ctr,Univ Cincinnati,1
+Mem Sloan Kettering Canc Ctr,Univ Hosp Munster,4
+Mem Sloan Kettering Canc Ctr,Univ Klinikum Munster,1
+Mem Sloan Kettering Canc Ctr,Univ Manchester,2
+Mem Sloan Kettering Canc Ctr,Univ Oklahoma,2
+Mem Sloan Kettering Canc Ctr,Univ Penn,5
+Mem Sloan Kettering Canc Ctr,Univ Southern Calif,4
+Mem Sloan Kettering Canc Ctr,Univ Texas MD Anderson Canc Ctr,14
+Mem Sloan Kettering Canc Ctr,Univ Washington,7
+Mem Sloan Kettering Canc Ctr,Univ Wisconsin,1
+Mem Sloan Kettering Canc Ctr,Washington Univ,2
+Mem Sloan Kettering Canc Ctr,Weill Cornell Med Coll,3
+Mem Sloan Kettering Canc Ctr,Yale Univ,2
+NCI,Natl Canc Ctr,1
+NCI,Pfizer Inc,21
+NCI,Princess Maxima Ctr Pediat Oncol,11
+NCI,Sarah Cannon Res Inst,1
+NCI,St Jude Childrens Res Hosp,12
+NCI,Stanford Canc Inst,7
+NCI,Stanford Univ,5
+NCI,Univ Alabama Birmingham,1
+NCI,Univ Bologna,2
+NCI,Univ Calif Davis,5
+NCI,Univ Calif Irvine,7
+NCI,Univ Calif San Francisco,5
+NCI,Univ Cattolica Sacro Cuore,5
+NCI,Univ Chicago,9
+NCI,Univ Cincinnati,8
+NCI,Univ Colorado,6
+NCI,Univ Hosp Munster,3
+NCI,Univ Klinikum Munster,2
+NCI,Univ Manchester,1
+NCI,Univ Penn,9
+NCI,Univ Southern Calif,15
+NCI,Univ Texas MD Anderson Canc Ctr,18
+NCI,Univ Washington,7
+NCI,Weill Cornell Med Coll,4
+Natl Canc Ctr,Pfizer Inc,11
+Natl Canc Ctr,Princess Maxima Ctr Pediat Oncol,1
+Natl Canc Ctr,Stanford Canc Inst,1
+Natl Canc Ctr,Univ Alabama Birmingham,6
+Natl Canc Ctr,Univ Calif San Francisco,2
+Natl Canc Ctr,Univ Chicago,1
+Natl Canc Ctr,Univ Cincinnati,1
+Natl Canc Ctr,Univ Hosp Munster,1
+Natl Canc Ctr,Univ Penn,5
+Natl Canc Ctr,Univ Southern Calif,1
+Natl Canc Ctr,Univ Texas MD Anderson Canc Ctr,9
+Natl Canc Ctr,Washington Univ,2
+Ohio State Univ,Pfizer Inc,3
+Ohio State Univ,Sarah Cannon Res Inst,9
+Ohio State Univ,Seattle Genet Inc,1
+Ohio State Univ,Stanford Canc Inst,1
+Ohio State Univ,Stanford Univ,1
+Ohio State Univ,Univ Alabama Birmingham,5
+Ohio State Univ,Univ Calif Irvine,1
+Ohio State Univ,Univ Chicago,2
+Ohio State Univ,Univ Hosp Munster,2
+Ohio State Univ,Univ Manchester,1
+Ohio State Univ,Univ Oklahoma,6
+Ohio State Univ,Univ Penn,4
+Ohio State Univ,Univ Southern Calif,1
+Ohio State Univ,Univ Texas MD Anderson Canc Ctr,8
+Ohio State Univ,Univ Washington,2
+Ohio State Univ,Washington Univ,1
+Pfizer Inc,Princess Maxima Ctr Pediat Oncol,14
+Pfizer Inc,St Jude Childrens Res Hosp,13
+Pfizer Inc,Stanford Canc Inst,38
+Pfizer Inc,Stanford Univ,4
+Pfizer Inc,Univ Alabama Birmingham,10
+Pfizer Inc,Univ Bologna,10
+Pfizer Inc,Univ Calif Irvine,42
+Pfizer Inc,Univ Calif San Francisco,12
+Pfizer Inc,Univ Cattolica Sacro Cuore,10
+Pfizer Inc,Univ Chicago,51
+Pfizer Inc,Univ Cincinnati,15
+Pfizer Inc,Univ Colorado,8
+Pfizer Inc,Univ Hosp Munster,16
+Pfizer Inc,Univ Klinikum Munster,26
+Pfizer Inc,Univ Penn,15
+Pfizer Inc,Univ Southern Calif,21
+Pfizer Inc,Univ Texas MD Anderson Canc Ctr,109
+Pfizer Inc,Univ Washington,34
+Pfizer Inc,Univ Wisconsin,3
+Pfizer Inc,Washington Univ,1
+Pfizer Inc,Weill Cornell Med Coll,3
+Princess Maxima Ctr Pediat Oncol,St Jude Childrens Res Hosp,6
+Princess Maxima Ctr Pediat Oncol,Stanford Canc Inst,3
+Princess Maxima Ctr Pediat Oncol,Stanford Univ,1
+Princess Maxima Ctr Pediat Oncol,Univ Calif Irvine,2
+Princess Maxima Ctr Pediat Oncol,Univ Calif San Francisco,10
+Princess Maxima Ctr Pediat Oncol,Univ Cattolica Sacro Cuore,5
+Princess Maxima Ctr Pediat Oncol,Univ Chicago,3
+Princess Maxima Ctr Pediat Oncol,Univ Cincinnati,13
+Princess Maxima Ctr Pediat Oncol,Univ Colorado,6
+Princess Maxima Ctr Pediat Oncol,Univ Hosp Munster,3
+Princess Maxima Ctr Pediat Oncol,Univ Penn,5
+Princess Maxima Ctr Pediat Oncol,Univ Southern Calif,10
+Princess Maxima Ctr Pediat Oncol,Univ Texas MD Anderson Canc Ctr,10
+Sarah Cannon Res Inst,Seattle Genet Inc,4
+Sarah Cannon Res Inst,Stanford Univ,2
+Sarah Cannon Res Inst,Univ Alabama Birmingham,6
+Sarah Cannon Res Inst,Univ Calif Davis,1
+Sarah Cannon Res Inst,Univ Calif San Francisco,1
+Sarah Cannon Res Inst,Univ Chicago,1
+Sarah Cannon Res Inst,Univ Hosp Munster,1
+Sarah Cannon Res Inst,Univ Manchester,1
+Sarah Cannon Res Inst,Univ Oklahoma,9
+Sarah Cannon Res Inst,Univ Penn,5
+Sarah Cannon Res Inst,Univ Southern Calif,1
+Sarah Cannon Res Inst,Univ Texas MD Anderson Canc Ctr,3
+Sarah Cannon Res Inst,Univ Washington,3
+Sarah Cannon Res Inst,Univ Wisconsin,1
+Sarah Cannon Res Inst,Washington Univ,1
+Sarah Cannon Res Inst,Weill Cornell Med Coll,2
+Seattle Genet Inc,Univ Alabama Birmingham,2
+Seattle Genet Inc,Univ Calif San Francisco,1
+Seattle Genet Inc,Univ Colorado,1
+Seattle Genet Inc,Univ Manchester,1
+Seattle Genet Inc,Univ Penn,1
+Seattle Genet Inc,Univ Texas MD Anderson Canc Ctr,2
+Seattle Genet Inc,Univ Washington,6
+Seattle Genet Inc,Washington Univ,1
+Seattle Genet Inc,Weill Cornell Med Coll,2
+Seattle Genet Inc,Yale Univ,1
+St Jude Childrens Res Hosp,Stanford Canc Inst,6
+St Jude Childrens Res Hosp,Stanford Univ,2
+St Jude Childrens Res Hosp,Univ Bologna,2
+St Jude Childrens Res Hosp,Univ Calif Davis,2
+St Jude Childrens Res Hosp,Univ Calif Irvine,6
+St Jude Childrens Res Hosp,Univ Calif San Francisco,2
+St Jude Childrens Res Hosp,Univ Cattolica Sacro Cuore,3
+St Jude Childrens Res Hosp,Univ Chicago,9
+St Jude Childrens Res Hosp,Univ Cincinnati,4
+St Jude Childrens Res Hosp,Univ Colorado,2
+St Jude Childrens Res Hosp,Univ Hosp Munster,2
+St Jude Childrens Res Hosp,Univ Klinikum Munster,3
+St Jude Childrens Res Hosp,Univ Penn,3
+St Jude Childrens Res Hosp,Univ Southern Calif,5
+St Jude Childrens Res Hosp,Univ Texas MD Anderson Canc Ctr,15
+St Jude Childrens Res Hosp,Univ Washington,5
+St Jude Childrens Res Hosp,Weill Cornell Med Coll,1
+Stanford Canc Inst,Univ Alabama Birmingham,1
+Stanford Canc Inst,Univ Bologna,5
+Stanford Canc Inst,Univ Calif Irvine,20
+Stanford Canc Inst,Univ Calif San Francisco,3
+Stanford Canc Inst,Univ Cattolica Sacro Cuore,2
+Stanford Canc Inst,Univ Chicago,27
+Stanford Canc Inst,Univ Cincinnati,3
+Stanford Canc Inst,Univ Colorado,2
+Stanford Canc Inst,Univ Hosp Munster,6
+Stanford Canc Inst,Univ Klinikum Munster,16
+Stanford Canc Inst,Univ Penn,4
+Stanford Canc Inst,Univ Southern Calif,9
+Stanford Canc Inst,Univ Texas MD Anderson Canc Ctr,45
+Stanford Canc Inst,Univ Washington,22
+Stanford Canc Inst,Weill Cornell Med Coll,1
+Stanford Univ,Univ Alabama Birmingham,2
+Stanford Univ,Univ Bologna,1
+Stanford Univ,Univ Calif Davis,1
+Stanford Univ,Univ Calif Irvine,4
+Stanford Univ,Univ Cattolica Sacro Cuore,1
+Stanford Univ,Univ Chicago,2
+Stanford Univ,Univ Colorado,1
+Stanford Univ,Univ Manchester,1
+Stanford Univ,Univ Penn,2
+Stanford Univ,Univ Southern Calif,4
+Stanford Univ,Univ Texas MD Anderson Canc Ctr,10
+Stanford Univ,Univ Washington,1
+Stanford Univ,Univ Wisconsin,2
+Stanford Univ,Yale Univ,1
+Univ Alabama Birmingham,Univ Calif Davis,1
+Univ Alabama Birmingham,Univ Calif Irvine,1
+Univ Alabama Birmingham,Univ Chicago,3
+Univ Alabama Birmingham,Univ Klinikum Munster,1
+Univ Alabama Birmingham,Univ Manchester,4
+Univ Alabama Birmingham,Univ Oklahoma,4
+Univ Alabama Birmingham,Univ Penn,3
+Univ Alabama Birmingham,Univ Southern Calif,2
+Univ Alabama Birmingham,Univ Texas MD Anderson Canc Ctr,16
+Univ Alabama Birmingham,Univ Washington,5
+Univ Alabama Birmingham,Univ Wisconsin,2
+Univ Alabama Birmingham,Washington Univ,5
+Univ Alabama Birmingham,Weill Cornell Med Coll,2
+Univ Bologna,Univ Calif Irvine,8
+Univ Bologna,Univ Calif San Francisco,1
+Univ Bologna,Univ Chicago,9
+Univ Bologna,Univ Cincinnati,1
+Univ Bologna,Univ Colorado,1
+Univ Bologna,Univ Hosp Munster,3
+Univ Bologna,Univ Klinikum Munster,5
+Univ Bologna,Univ Penn,1
+Univ Bologna,Univ Southern Calif,3
+Univ Bologna,Univ Texas MD Anderson Canc Ctr,12
+Univ Bologna,Univ Washington,7
+Univ Bologna,Univ Wisconsin,1
+Univ Calif Davis,Univ Calif San Francisco,1
+Univ Calif Davis,Univ Penn,1
+Univ Calif Davis,Univ Texas MD Anderson Canc Ctr,1
+Univ Calif Davis,Weill Cornell Med Coll,3
+Univ Calif Irvine,Univ Calif San Francisco,5
+Univ Calif Irvine,Univ Cattolica Sacro Cuore,1
+Univ Calif Irvine,Univ Chicago,30
+Univ Calif Irvine,Univ Cincinnati,5
+Univ Calif Irvine,Univ Colorado,3
+Univ Calif Irvine,Univ Hosp Munster,6
+Univ Calif Irvine,Univ Klinikum Munster,13
+Univ Calif Irvine,Univ Penn,4
+Univ Calif Irvine,Univ Southern Calif,15
+Univ Calif Irvine,Univ Texas MD Anderson Canc Ctr,88
+Univ Calif Irvine,Univ Washington,26
+Univ Calif Irvine,Univ Wisconsin,4
+Univ Calif Irvine,Weill Cornell Med Coll,1
+Univ Calif San Francisco,Univ Cattolica Sacro Cuore,5
+Univ Calif San Francisco,Univ Chicago,5
+Univ Calif San Francisco,Univ Cincinnati,8
+Univ Calif San Francisco,Univ Colorado,1
+Univ Calif San Francisco,Univ Hosp Munster,1
+Univ Calif San Francisco,Univ Klinikum Munster,1
+Univ Calif San Francisco,Univ Oklahoma,1
+Univ Calif San Francisco,Univ Penn,3
+Univ Calif San Francisco,Univ Southern Calif,7
+Univ Calif San Francisco,Univ Texas MD Anderson Canc Ctr,13
+Univ Calif San Francisco,Univ Washington,4
+Univ Calif San Francisco,Weill Cornell Med Coll,1
+Univ Cattolica Sacro Cuore,Univ Chicago,4
+Univ Cattolica Sacro Cuore,Univ Cincinnati,5
+Univ Cattolica Sacro Cuore,Univ Colorado,4
+Univ Cattolica Sacro Cuore,Univ Hosp Munster,2
+Univ Cattolica Sacro Cuore,Univ Penn,2
+Univ Cattolica Sacro Cuore,Univ Southern Calif,6
+Univ Cattolica Sacro Cuore,Univ Texas MD Anderson Canc Ctr,7
+Univ Cattolica Sacro Cuore,Univ Washington,2
+Univ Cattolica Sacro Cuore,Univ Wisconsin,2
+Univ Cattolica Sacro Cuore,Yale Univ,1
+Univ Chicago,Univ Cincinnati,4
+Univ Chicago,Univ Colorado,3
+Univ Chicago,Univ Hosp Munster,8
+Univ Chicago,Univ Klinikum Munster,19
+Univ Chicago,Univ Penn,7
+Univ Chicago,Univ Southern Calif,13
+Univ Chicago,Univ Texas MD Anderson Canc Ctr,71
+Univ Chicago,Univ Washington,30
+Univ Chicago,Univ Wisconsin,2
+Univ Chicago,Weill Cornell Med Coll,4
+Univ Cincinnati,Univ Colorado,3
+Univ Cincinnati,Univ Hosp Munster,1
+Univ Cincinnati,Univ Klinikum Munster,1
+Univ Cincinnati,Univ Penn,5
+Univ Cincinnati,Univ Southern Calif,10
+Univ Cincinnati,Univ Texas MD Anderson Canc Ctr,12
+Univ Cincinnati,Univ Washington,4
+Univ Colorado,Univ Hosp Munster,1
+Univ Colorado,Univ Klinikum Munster,1
+Univ Colorado,Univ Penn,3
+Univ Colorado,Univ Southern Calif,3
+Univ Colorado,Univ Texas MD Anderson Canc Ctr,7
+Univ Colorado,Univ Washington,2
+Univ Colorado,Yale Univ,2
+Univ Hosp Munster,Univ Klinikum Munster,4
+Univ Hosp Munster,Univ Manchester,1
+Univ Hosp Munster,Univ Penn,1
+Univ Hosp Munster,Univ Southern Calif,3
+Univ Hosp Munster,Univ Texas MD Anderson Canc Ctr,15
+Univ Hosp Munster,Univ Washington,5
+Univ Hosp Munster,Weill Cornell Med Coll,1
+Univ Klinikum Munster,Univ Penn,2
+Univ Klinikum Munster,Univ Southern Calif,4
+Univ Klinikum Munster,Univ Texas MD Anderson Canc Ctr,34
+Univ Klinikum Munster,Univ Washington,14
+Univ Manchester,Univ Penn,2
+Univ Manchester,Univ Texas MD Anderson Canc Ctr,5
+Univ Manchester,Washington Univ,2
+Univ Oklahoma,Univ Penn,1
+Univ Oklahoma,Weill Cornell Med Coll,1
+Univ Oklahoma,Yale Univ,1
+Univ Penn,Univ Southern Calif,6
+Univ Penn,Univ Texas MD Anderson Canc Ctr,16
+Univ Penn,Univ Washington,8
+Univ Penn,Univ Wisconsin,1
+Univ Penn,Washington Univ,4
+Univ Southern Calif,Univ Texas MD Anderson Canc Ctr,26
+Univ Southern Calif,Univ Washington,7
+Univ Southern Calif,Univ Wisconsin,1
+Univ Southern Calif,Weill Cornell Med Coll,5
+Univ Texas MD Anderson Canc Ctr,Univ Washington,52
+Univ Texas MD Anderson Canc Ctr,Univ Wisconsin,10
+Univ Texas MD Anderson Canc Ctr,Washington Univ,8
+Univ Texas MD Anderson Canc Ctr,Weill Cornell Med Coll,8
+Univ Washington,Univ Wisconsin,1
+Univ Washington,Washington Univ,3
+Univ Washington,Weill Cornell Med Coll,3
+Univ Wisconsin,Yale Univ,3
+Washington Univ,Weill Cornell Med Coll,1

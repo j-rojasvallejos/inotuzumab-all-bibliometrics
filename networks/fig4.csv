@@ -1,0 +1,31 @@
+name,label,x,y,r,color,show,TLS,lx,ly,font,cluster,bold
+cancer,Cancer,322.0,453.0,35.0,#DE622B,1,69,322.0,505.3525,24.25,2,1
+blood,Blood,676.0,634.0,33.1101,#1476AE,1,60,676.0,684.4626,24.25,1,1
+journal of clinical oncology,"Journal of Clinical
+Oncology",705.0,433.0,32.449,#1476AE,1,57,705.0,495.654,24.25,1,1
+clinical cancer research,"Clinical Cancer
+Research",552.0,271.0,31.9986,#1476AE,1,55,552.0,330.0236,21.25,1,0
+molecular cancer therapeutics,"Molecular Cancer
+Therapeutics",590.0,75.0,30.1091,#1476AE,1,47,590.0,132.1341,21.25,1,0
+lancet oncology,Lancet Oncology,235.0,249.0,29.3594,#DE622B,1,44,235.0,294.1219,21.25,2,0
+blood advances,Blood Advances,379.0,130.0,29.1038,#DE622B,1,43,379.0,174.8663,21.25,2,0
+leukemia,Leukemia,933.0,395.0,26.9419,#1476AE,1,35,933.0,437.7044,21.25,1,0
+pediatric blood & cancer,"Pediatric Blood
+& Cancer",952.0,569.0,25.7678,#1476AE,1,31,952.0,621.7928,21.25,1,0
+haematologica,Haematologica,777.0,248.0,23.5135,#1476AE,1,24,777.0,287.276,21.25,1,0
+international journal of hematology,"International Journal
+of Hematology",378.0,640.0,23.5135,#DE622B,1,24,378.0,688.8955,19.7,2,0
+british journal of haematology,"British Journal of
+Haematology",512.0,514.0,22.447,#1476AE,1,21,512.0,563.472,21.25,1,0
+american journal of hematology,"American Journal
+of Hematology",110.0,456.0,21.693,#DE622B,1,19,110.0,504.718,21.25,2,0
+clinical lymphoma myeloma & leukemia,"Clinical Lymphoma,
+Myeloma & Leukemia",159.0,89.0,19.1536,#DE622B,1,13,159.0,133.5356,19.7,2,0
+leukemia research,Leukemia Research,130.0,620.0,18.1797,#DE622B,1,11,130.0,653.9422,21.25,2,0
+cancers,Cancers,78.0,227.0,17.1124,#DE622B,1,9,78.0,259.8749,21.25,2,0
+investigational new drugs,"Investigational
+New Drugs",815.0,95.0,15.2567,#1476AE,1,6,815.0,137.2817,21.25,1,0
+gynecologic oncology,"Gynecologic
+Oncology",1070.0,251.0,14.5373,#1476AE,1,5,1070.0,292.5623,21.25,1,0
+journal of pharmaceutical and biomedical analysis,"Journal of Pharmaceutical
+and Biomedical Analysis",1041.0,58.0,10.3708,#1476AE,1,1,1041.0,93.7528,19.7,1,0

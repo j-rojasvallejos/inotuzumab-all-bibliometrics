@@ -1,0 +1,65 @@
+name,label,x,y,r,color,show,TLS,lx,ly,font,cluster,bold
+Univ Texas MD Anderson Canc Ctr,MD Anderson,542.0,535.0,23.3,#1476AE,1,1013,536.0,577.0,22.5,1,1
+Pfizer Inc,Pfizer,785.2575,470.3492,20.948,#1476AE,1,759,785.2575,507.7222,22.5,1,1
+Cleveland Clin,Cleveland Clinic,698.0,318.0,20.898,#1476AE,1,754,698.0,280.0,22.5,1,1
+Dana Farber Canc Inst,Dana-Farber,667.0,422.0,20.2848,#1476AE,1,694,667.0,457.1198,19.5,1,0
+Univ Chicago,Univ. of Chicago,730.0,566.0,18.1315,#1476AE,1,503,730.0,598.9665,19.5,1,0
+Univ Calif Irvine,UC Irvine,932.0,417.0,17.3858,#1476AE,1,444,932.0,449.2208,19.5,1,0
+Univ Washington,Univ. of Washington,539.0,406.0,16.9333,#1476AE,1,410,420.0,411.0,19.5,1,0
+Stanford Canc Inst,"Stanford Cancer
+Institute",758.0,654.0,15.9236,#1476AE,0,339,758.0,654.0,19.5,1,0
+Univ Southern Calif,"Univ. of Southern
+California",1012.0,345.0,14.5457,#DE622B,1,253,1000.0,306.0,19.5,3,0
+Goethe Univ,Goethe Univ.,926.0,512.0,14.5284,#1476AE,0,252,926.0,512.0,19.5,1,0
+NCI,NCI,843.0,276.0,14.1568,#DE622B,1,231,842.0,244.0,19.5,3,0
+Univ Klinikum Munster,Univ Klinikum Munster,926.8473,607.4167,14.0475,#1476AE,0,225,926.8473,607.4167,19.5,1,0
+Univ Penn,Univ. of Pennsylvania,707.0,176.0,13.339,#DE622B,1,188,707.0,204.174,19.5,3,0
+Mem Sloan Kettering Canc Ctr,"Memorial Sloan
+Kettering",559.0,199.0,12.8198,#008772,1,163,553.0,159.0,19.5,2,0
+Univ Alabama Birmingham,"Univ. of Alabama
+at Birmingham",350.0,480.0,12.6011,#008772,1,153,355.0,522.0,19.5,2,0
+St Jude Childrens Res Hosp,St Jude Childrens Res Hosp,886.0,194.0,12.3751,#DE622B,0,143,886.0,194.0,19.5,3,0
+Univ Cincinnati,Univ Cincinnati,1068.5962,235.0187,12.3521,#DE622B,0,142,1068.5962,235.0187,19.5,3,0
+Univ Calif San Francisco,Univ Calif San Francisco,923.0,239.0,12.2357,#DE622B,0,137,923.0,239.0,19.5,3,0
+Princess Maxima Ctr Pediat Oncol,Princess Maxima Ctr Pediat Oncol,1134.0,310.0,12.2121,#DE622B,0,136,1134.0,310.0,19.5,3,0
+Univ Hosp Munster,Univ Hosp Munster,826.0,364.0,12.1648,#1476AE,0,134,826.0,364.0,19.5,1,0
+Fox Chase Canc Ctr,"Fox Chase
+Cancer Center",393.0,103.0,12.1171,#008772,1,132,394.0,57.0,19.5,2,0
+Karmanos Canc Inst,Karmanos Canc Inst,878.0,565.0,11.9963,#1476AE,0,127,878.0,565.0,19.5,1,0
+Johns Hopkins Univ,Johns Hopkins Univ,1050.0,483.0,11.9474,#1476AE,0,125,1050.0,483.0,19.5,1,0
+City Hope Natl Med Ctr,City Hope Natl Med Ctr,609.1079,615.0392,11.898,#1476AE,0,123,609.1079,615.0392,19.5,1,0
+Childrens Hosp Philadelphia,Childrens Hosp Philadelphia,1066.5712,412.6698,11.7474,#DE622B,0,117,1066.5712,412.6698,19.5,3,0
+Sarah Cannon Res Inst,"Sarah Cannon
+Research Institute",164.0,164.0,11.7219,#008772,1,116,163.0,106.0,19.5,2,0
+Univ Bologna,Univ Bologna,875.0,642.0,11.5929,#1476AE,0,111,875.0,642.0,19.5,1,0
+Mayo Clin,Mayo Clin,957.3505,176.5724,11.4875,#DE622B,0,107,957.3505,176.5724,19.5,3,0
+Ohio State Univ,Ohio State Univ.,241.0,431.0,11.4073,#008772,1,104,222.0,461.0,19.5,2,0
+Massachusetts Gen Hosp,"Massachusetts
+General Hospital",583.0,78.0,11.3258,#008772,1,101,583.0,41.5042,19.5,2,0
+Univ Cattolica Sacro Cuore,Univ Cattolica Sacro Cuore,826.0,139.0,11.2431,#DE622B,0,98,826.0,139.0,19.5,3,0
+Fred Hutchinson Canc Res Ctr,Fred Hutchinson Canc Res Ctr,374.0,379.0,11.0162,#008772,0,90,374.0,379.0,19.5,2,0
+CHRU Lille,CHRU Lille,967.6284,263.9115,10.9871,#DE622B,0,89,967.6284,263.9115,19.5,3,0
+Genentech Inc,Genentech,412.1129,216.6392,10.9285,#008772,1,87,412.1129,242.4027,19.5,2,0
+Stanford Univ,Stanford Univ,558.0,294.0,10.8393,#008772,0,84,558.0,294.0,19.5,2,0
+ADC Therapeut UK Ltd,ADC Therapeutics UK,393.0,305.0,10.7485,#008772,0,81,393.0,305.0,19.5,2,0
+ImmunoGen Inc,ImmunoGen,135.0,326.0,10.656,#008772,1,78,135.0,351.491,19.5,2,0
+Univ Colorado,Univ. of Colorado,895.0,98.0,10.6248,#DE622B,0,77,895.0,98.0,19.5,3,0
+Weill Cornell Med Coll,Weill Cornell Med Coll,494.0,343.0,10.5617,#008772,0,75,494.0,343.0,19.5,2,0
+Natl Canc Ctr,Natl Canc Ctr,681.0,96.0,10.3006,#008772,0,67,681.0,96.0,19.5,2,0
+Seattle Genet Inc,Seattle Genet Inc,312.0,204.0,10.1987,#008772,0,64,312.0,204.0,19.5,2,0
+Med Coll Wisconsin,Med Coll Wisconsin,341.0,570.0,10.1294,#008772,0,62,341.0,570.0,19.5,2,0
+Univ Wisconsin,Univ Wisconsin,214.0,538.0,10.1294,#008772,0,62,214.0,538.0,19.5,2,0
+Washington Univ,Washington Univ,245.0,266.0,9.8777,#008772,0,55,245.0,266.0,19.5,2,0
+Univ Oklahoma,Univ Oklahoma,271.0,141.0,9.8029,#008772,0,53,271.0,141.0,19.5,2,0
+Hackensack Univ,Hackensack Univ,71.0,255.0,9.4055,#008772,0,43,71.0,255.0,19.5,2,0
+Emory Univ,Emory Univ,309.8147,93.5963,9.3633,#008772,0,42,309.8147,93.5963,19.5,2,0
+Duke Univ,Duke Univ,486.4453,77.0,9.2337,#008772,0,39,486.4453,77.0,19.5,2,0
+Florida Canc Specialists,Florida Canc Specialists,519.0,254.0,9.1445,#008772,0,37,519.0,254.0,19.5,2,0
+Univ Manchester,Univ Manchester,302.0,338.0,9.0529,#008772,0,35,302.0,338.0,19.5,2,0
+Amgen Inc,Amgen Inc,460.0,621.0,8.8614,#008772,0,31,460.0,621.0,19.5,2,0
+Columbia Univ,Columbia Univ,57.0,391.0,8.4936,#008772,0,24,57.0,391.0,19.5,2,0
+Harvard Med Sch,Harvard Med Sch,108.0,466.0,8.379,#008772,0,22,108.0,466.0,19.5,2,0
+Yale Univ,Yale Univ,100.0,190.0,8.379,#008772,0,22,100.0,190.0,19.5,2,0
+Univ Calif Davis,Univ Calif Davis,183.0,257.0,8.1967,#008772,0,19,183.0,257.0,19.5,2,0
+Daiichi Sankyo Co Ltd,Daiichi Sankyo Co Ltd,476.0,123.0,7.8573,#008772,0,14,476.0,123.0,19.5,2,0
+Immunomedics,Immunomedics,1120.0,157.7772,6.8997,#DE622B,0,4,1120.0,157.7772,19.5,3,0
