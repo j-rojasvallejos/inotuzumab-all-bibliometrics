@@ -1,0 +1,96 @@
+entity_1,entity_2,weight
+american journal of hematology,blood,1
+american journal of hematology,blood advances,1
+american journal of hematology,british journal of haematology,1
+american journal of hematology,cancer,5
+american journal of hematology,clinical cancer research,2
+american journal of hematology,international journal of hematology,1
+american journal of hematology,journal of clinical oncology,4
+american journal of hematology,lancet oncology,3
+american journal of hematology,leukemia research,1
+blood,blood advances,6
+blood,british journal of haematology,4
+blood,cancer,6
+blood,clinical cancer research,7
+blood,haematologica,3
+blood,international journal of hematology,3
+blood,investigational new drugs,1
+blood,journal of clinical oncology,6
+blood,lancet oncology,1
+blood,leukemia,6
+blood,leukemia research,3
+blood,molecular cancer therapeutics,8
+blood,pediatric blood & cancer,5
+blood advances,british journal of haematology,1
+blood advances,cancer,11
+blood advances,cancers,1
+blood advances,clinical cancer research,2
+blood advances,clinical lymphoma myeloma & leukemia,2
+blood advances,haematologica,1
+blood advances,international journal of hematology,2
+blood advances,journal of clinical oncology,4
+blood advances,lancet oncology,5
+blood advances,leukemia,2
+blood advances,molecular cancer therapeutics,4
+blood advances,pediatric blood & cancer,1
+british journal of haematology,clinical cancer research,2
+british journal of haematology,haematologica,1
+british journal of haematology,international journal of hematology,1
+british journal of haematology,journal of clinical oncology,2
+british journal of haematology,lancet oncology,1
+british journal of haematology,leukemia,1
+british journal of haematology,leukemia research,1
+british journal of haematology,molecular cancer therapeutics,4
+british journal of haematology,pediatric blood & cancer,2
+cancer,cancers,2
+cancer,clinical cancer research,4
+cancer,clinical lymphoma myeloma & leukemia,4
+cancer,haematologica,3
+cancer,international journal of hematology,7
+cancer,journal of clinical oncology,5
+cancer,lancet oncology,12
+cancer,leukemia,1
+cancer,leukemia research,4
+cancer,pediatric blood & cancer,5
+cancers,clinical cancer research,1
+cancers,clinical lymphoma myeloma & leukemia,1
+cancers,haematologica,2
+cancers,molecular cancer therapeutics,2
+clinical cancer research,gynecologic oncology,1
+clinical cancer research,haematologica,3
+clinical cancer research,international journal of hematology,1
+clinical cancer research,investigational new drugs,2
+clinical cancer research,journal of clinical oncology,9
+clinical cancer research,lancet oncology,3
+clinical cancer research,leukemia,2
+clinical cancer research,leukemia research,1
+clinical cancer research,molecular cancer therapeutics,11
+clinical cancer research,pediatric blood & cancer,4
+clinical lymphoma myeloma & leukemia,haematologica,1
+clinical lymphoma myeloma & leukemia,journal of clinical oncology,1
+clinical lymphoma myeloma & leukemia,lancet oncology,4
+gynecologic oncology,journal of clinical oncology,3
+gynecologic oncology,molecular cancer therapeutics,1
+haematologica,international journal of hematology,1
+haematologica,journal of clinical oncology,3
+haematologica,leukemia,4
+haematologica,molecular cancer therapeutics,1
+haematologica,pediatric blood & cancer,1
+international journal of hematology,journal of clinical oncology,2
+international journal of hematology,lancet oncology,2
+international journal of hematology,leukemia,2
+international journal of hematology,pediatric blood & cancer,2
+investigational new drugs,journal of clinical oncology,1
+investigational new drugs,leukemia,1
+investigational new drugs,molecular cancer therapeutics,1
+journal of clinical oncology,lancet oncology,4
+journal of clinical oncology,leukemia,5
+journal of clinical oncology,molecular cancer therapeutics,4
+journal of clinical oncology,pediatric blood & cancer,4
+journal of pharmaceutical and biomedical analysis,molecular cancer therapeutics,1
+lancet oncology,leukemia,2
+lancet oncology,molecular cancer therapeutics,4
+lancet oncology,pediatric blood & cancer,3
+leukemia,molecular cancer therapeutics,5
+leukemia,pediatric blood & cancer,4
+leukemia research,molecular cancer therapeutics,1

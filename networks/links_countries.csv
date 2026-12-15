@@ -1,0 +1,134 @@
+entity_1,entity_2,weight
+Australia,Belgium,3
+Australia,Canada,5
+Australia,Czech Republic,3
+Australia,Denmark,3
+Australia,England,9
+Australia,France,10
+Australia,Germany,11
+Australia,Israel,6
+Australia,Italy,7
+Australia,Japan,8
+Australia,Netherlands,8
+Australia,People's R China,4
+Australia,South Korea,1
+Australia,Spain,7
+Australia,Switzerland,6
+Australia,USA,41
+Belgium,Canada,6
+Belgium,Czech Republic,3
+Belgium,Denmark,2
+Belgium,England,12
+Belgium,France,12
+Belgium,Germany,10
+Belgium,Israel,3
+Belgium,Italy,5
+Belgium,Japan,7
+Belgium,Netherlands,5
+Belgium,People's R China,5
+Belgium,South Korea,3
+Belgium,Spain,8
+Belgium,Switzerland,7
+Belgium,USA,46
+Canada,Czech Republic,2
+Canada,Denmark,3
+Canada,England,9
+Canada,France,11
+Canada,Germany,13
+Canada,Israel,5
+Canada,Italy,7
+Canada,Japan,11
+Canada,Netherlands,5
+Canada,People's R China,4
+Canada,Spain,11
+Canada,Switzerland,4
+Canada,USA,52
+Czech Republic,Denmark,5
+Czech Republic,England,8
+Czech Republic,France,14
+Czech Republic,Germany,18
+Czech Republic,Israel,10
+Czech Republic,Italy,9
+Czech Republic,Japan,7
+Czech Republic,Netherlands,15
+Czech Republic,People's R China,3
+Czech Republic,South Korea,1
+Czech Republic,Spain,11
+Czech Republic,Switzerland,4
+Czech Republic,USA,36
+Denmark,England,5
+Denmark,France,9
+Denmark,Germany,11
+Denmark,Israel,8
+Denmark,Italy,7
+Denmark,Japan,5
+Denmark,Netherlands,12
+Denmark,People's R China,2
+Denmark,Spain,7
+Denmark,Switzerland,3
+Denmark,USA,25
+England,France,28
+England,Germany,56
+England,Israel,9
+England,Italy,29
+England,Japan,28
+England,Netherlands,18
+England,People's R China,15
+England,South Korea,5
+England,Spain,23
+England,Switzerland,28
+England,USA,192
+France,Germany,43
+France,Israel,21
+France,Italy,24
+France,Japan,20
+France,Netherlands,29
+France,People's R China,11
+France,South Korea,3
+France,Spain,27
+France,Switzerland,16
+France,USA,127
+Germany,Israel,24
+Germany,Italy,59
+Germany,Japan,42
+Germany,Netherlands,36
+Germany,People's R China,26
+Germany,South Korea,7
+Germany,Spain,41
+Germany,Switzerland,16
+Germany,USA,262
+Israel,Italy,13
+Israel,Japan,6
+Israel,Netherlands,23
+Israel,People's R China,2
+Israel,South Korea,1
+Israel,Spain,14
+Israel,Switzerland,7
+Israel,USA,45
+Italy,Japan,12
+Italy,Netherlands,24
+Italy,People's R China,13
+Italy,South Korea,3
+Italy,Spain,23
+Italy,Switzerland,12
+Italy,USA,128
+Japan,Netherlands,14
+Japan,People's R China,19
+Japan,South Korea,4
+Japan,Spain,19
+Japan,Switzerland,16
+Japan,USA,119
+Netherlands,People's R China,7
+Netherlands,Spain,23
+Netherlands,Switzerland,14
+Netherlands,USA,90
+People's R China,South Korea,3
+People's R China,Spain,7
+People's R China,Switzerland,6
+People's R China,USA,77
+South Korea,Spain,4
+South Korea,Switzerland,2
+South Korea,USA,17
+Spain,Switzerland,12
+Spain,USA,118
+Switzerland,USA,75
