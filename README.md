@@ -2,6 +2,14 @@
 
 **Marcela Espinoza, Florencia Flen-Rossi and Jorge Rojas-Vallejos**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25252340.svg)](https://doi.org/10.5281/zenodo.25252340)
+
+**Cite the archived dataset**
+
+Espinoza, M., Flen-Rossi, F., & Rojas-Vallejos, J. (2026). *Bibliometric data on inotuzumab ozogamicin and related research in acute lymphoblastic leukemia, 2010–2024* (v1.0.0) [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25252340](https://doi.org/10.5281/zenodo.25252340)
+
+[Download the archived files](https://zenodo.org/records/25252340) · [GitHub release](https://github.com/j-rojasvallejos/inotuzumab-all-bibliometrics/releases/tag/v1.0.0) · [All versions](https://doi.org/10.5281/zenodo.25252339)
+
 This dataset accompanies *Bibliometric analysis of global research on inotuzumab ozogamicin in acute lymphoblastic leukemia, 2010-2024*. The search covered inotuzumab ozogamicin and related anti-CD22 and antibody–drug conjugate research. The 311 records describe the full search yield, including studies outside the specific drug–disease pair. The archive contains no patient data.
 
 ## Data and coverage
@@ -13,7 +21,7 @@ This dataset accompanies *Bibliometric analysis of global research on inotuzumab
 | [Tables and annual series](derived_tables/) | Seven article tables and two series of annual publication counts, with citations by publication year. |
 | [Citation networks](networks/) | Weighted links between journals and between countries. Each unordered pair occurs once. |
 | [Reconstruction script](rebuild.py) | Python code for rebuilding Tables 1–6 and the annual series, checking the ranking in Table 7 and computing the strengths in Tables 3 and 6. |
-| [Checksums](SHA256SUMS) | SHA-256 values for the archived files. |
+| [Checksums](SHA256SUMS) | SHA-256 values for this checkout. Use the manifest inside each release to verify the archived version. |
 
 ## Which records and dates were used?
 
